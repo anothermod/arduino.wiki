@@ -1,0 +1,21 @@
+## Intro
+
+***
+Voor mijn eerste stappen in Arduino heb ik een binaire teller gemaakt en deze later gemodificeerd om een analoge input te lezen en deze te weergeven op het display. Beide met een stuk code erbij.
+
+## Benodigde onderdelen
+
+
+***
+* Display: Common Anode type (SA52-11EWA compatible)
+* IC: 7447 of 74LS47
+* Weerstanden: 11x 220Ω
+* Leds: 4x
+* Potentiometer (regelbare weerstand) : 5kΩ
+* Arduino Uno of compatible
+
+## Binaire teller
+
+
+***
+Deze constructie telt 0 t/m 9 met bijpassende led-lichtjes in binaire formatie.
