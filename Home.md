@@ -13,9 +13,15 @@ Voor mijn eerste stappen in Arduino heb ik een binaire teller gemaakt en deze la
 * Leds: 4x
 * Potentiometer (regelbare weerstand) : 5kΩ
 * Arduino Uno of compatible
-![Display & IC](https://flic.kr/p/2n1uuFv)
+
 ## Binaire teller
 
 
 ***
 Deze constructie telt 0 t/m 9 met bijpassende led-lichtjes in binaire formatie.
+
+## Analoge input
+
+
+***
+Deze constructie gebruikt de vorige setup en voegt hier een analoge potentiometer aan toe. In plaats van tellen word de weerstand van de potentiometer omgezet in een nummer van 0 t/m 9 en weergeeft dit op het display.
