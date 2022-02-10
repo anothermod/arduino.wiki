@@ -14,7 +14,7 @@ Voor mijn eerste stappen in Arduino heb ik een binaire teller gemaakt en deze la
 * Potentiometer (regelbare weerstand) : 5kΩ
 * Arduino Uno of compatible
 
-[[https://github.com/anothermod/Display_binair/arduino/images/IC_Display.jpeg|alt=IC/Display]]
+[[https://github.com/anothermod/arduino/Display_binair/images/IC_Display.jpeg|alt=IC/Display]]
 ## Binaire teller
 
 
