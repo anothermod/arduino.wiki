@@ -13,8 +13,8 @@ Voor mijn eerste stappen in Arduino heb ik een binaire teller gemaakt en deze la
 * Leds: 4x
 * Potentiometer (regelbare weerstand) : 5kΩ
 * Arduino Uno of compatible
-![](https://github.com/anothermod/arduino/blob/main/images/IC_Display.jpeg|alt=IC/Display)
-[[https://github.com/anothermod/arduino/blob/main/images/IC_Display.jpeg|alt=IC/Display]]
+
+[[https://github.com/anothermod/arduino/blob/Display_binair/images/IC_Display.jpeg|alt=IC/Display]]
 ## Binaire teller
 
 
